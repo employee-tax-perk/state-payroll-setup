@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Practice form</title>
+<link rel="icon" href="data:,">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:#222;font:16px/1.45 Arial,"Liberation Sans",sans-serif}
+  .in{max-width:824px;padding:22px 0 60px 34px}
+  h1{font-size:26px;margin:0 0 4px}
+  .say{margin:0 0 16px;color:#555}
+  h2{font-size:18px;margin:22px 0 10px;padding-bottom:5px;border-bottom:1px solid #ccc}
+  .g{display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
+  label{display:block;font-size:14.5px;color:#333}
+  input,select{display:block;width:100%;height:36px;margin-top:4px;padding:5px 9px;border:1px solid #8a8a8a;border-radius:2px;background:#fff;font:16px Arial,"Liberation Sans",sans-serif;color:#111}
+  .w{grid-column:1/-1}
+  .three{display:grid;grid-template-columns:2fr 1.3fr .9fr;gap:12px 22px;grid-column:1/-1}
+  button{margin-top:24px;padding:9px 26px;font:bold 16px Arial,"Liberation Sans",sans-serif;border:1px solid #666;border-radius:3px;background:#e9e9e9;color:#222}
+  @media(max-width:700px){.in{padding:18px 18px 50px}.g,.three{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="in">
+  <h1>Practice form</h1>
+  <p class="say">This isn't a state website. It only shows what their forms ask for, and nothing gets sent.</p>
+  <h2>Business information</h2>
+  <div class="g">
+    <label>Legal business name<input id="n1"></label>
+    <label>Federal EIN<input id="n2"></label>
+    <label>Type of business<select id="n3"><option value="">Select one</option><option>Corporation</option><option>S corporation</option><option>Limited liability company</option><option>Partnership</option><option>Sole proprietorship</option></select></label>
+    <label>NAICS code<input id="n4"></label>
+    <label>Date of incorporation<input id="n5" placeholder="MM/DD/YYYY"></label>
+    <label>State of incorporation<select id="n6"><option value="">Select one</option><option>Florida</option><option>Georgia</option><option>Maine</option><option>Virginia</option></select></label>
+  </div>
+  <h2>Business address</h2>
+  <div class="g">
+    <label>Street address<input id="a1"></label>
+    <label>Suite<input id="a2"></label>
+    <div class="three">
+      <label>City<input id="a3"></label>
+      <label>State<select id="a4"><option value="">Select one</option><option>Florida</option><option>Georgia</option><option>Maine</option><option>Virginia</option></select></label>
+      <label>ZIP code<input id="a5"></label>
+    </div>
+    <label>Phone<input id="a6"></label>
+    <label>Email<input id="a7"></label>
+  </div>
+  <h2>Owner or officer</h2>
+  <div class="g">
+    <label>First name<input id="o1"></label>
+    <label>Last name<input id="o2"></label>
+    <label>Title<input id="o3"></label>
+    <label>Phone<input id="o5"></label>
+  </div>
+  <h2>Employees</h2>
+  <div class="g">
+    <label>Date of first payroll<input id="e1" placeholder="MM/DD/YYYY"></label>
+    <label>Number of employees<input id="e2"></label>
+  </div>
+  <button type="button">Submit</button>
+</div>
+</body>
+</html>
